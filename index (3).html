@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صاج · حاسبة السقف المعدني والصاج المضلع — Eng Amer Karim</title>
+<meta name="description" content="حاسبة سقف معدني: الميل ومعامل الميل، طول الصاج وعدد الصفائح والهدر، خطوط العوارض والبراغي، وزن الحديد، وتكلفة السقف وسعر المتر المغطى. Eng Amer Karim">
+<meta name="author" content="Eng Amer Karim">
+<meta property="og:title" content="صاج · حاسبة السقف المعدني والصاج المضلع — Eng Amer Karim">
+<meta property="og:description" content="من أبعاد السقف لعدد الصفائح والعوارض والبراغي والتكلفة.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Saj/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0c1014;--bg2:#121a21;--card:#16202a;--card2:#1b2833;--line:#273540;
+  --txt:#e9f0f4;--mut:#8fa3b0;--grn:#57c98b;--grn2:#8ff0b8;--amb:#f0b429;--red:#ef5b5b;--blu:#6aa9ff;
+  --r:16px;--sh:0 12px 30px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 72% -10%,#182530 0%,var(--bg) 55%) fixed;color:var(--txt);
+  font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+a{color:var(--grn2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);background:rgba(12,16,20,.88);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}
+.badge{border:1px solid var(--grn);color:var(--grn2);border-radius:999px;padding:1px 9px;font-size:.74rem;letter-spacing:.5px;font-weight:700}
+.nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.92rem;flex-wrap:wrap}
+.nav ul a{color:var(--mut)}.nav ul a:hover{color:var(--txt);text-decoration:none}
+.snd{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:.8rem;cursor:pointer}
+.snd[aria-pressed="true"]{color:var(--grn2);border-color:var(--grn)}
+.hero{padding:36px 0 8px}
+.hero .inner{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:center}
+.kicker{color:var(--grn2);font-size:.85rem;letter-spacing:.6px;margin-bottom:6px}
+h1{font-size:clamp(1.65rem,3.3vw,2.5rem)}
+.lead{color:var(--mut);font-size:1.01rem;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:4px 11px;font-size:.8rem}
+.scene{position:relative;height:330px;width:100%;max-width:470px;margin-inline:auto;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,#16222c,#0e161c 70%);overflow:hidden;box-shadow:var(--sh)}
+.scene svg{display:block;width:100%;height:100%}
+.cap{position:absolute;top:10px;right:12px;text-align:right;font-size:.7rem;color:var(--mut);line-height:1.5;pointer-events:none}
+.cap b{display:block;color:#dbe9f1;font-size:.78rem}
+.sbadge{position:absolute;left:12px;top:12px;background:rgba(87,201,139,.14);border:1px solid rgba(87,201,139,.45);color:#9ff0c4;
+  border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:700;direction:rtl}
+.sbadge.warn{background:rgba(239,91,91,.15);border-color:rgba(239,91,91,.5);color:#ffb4b4}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.calc{margin:24px 0 38px;padding:22px}
+.calc h2{font-size:1.2rem;margin-bottom:12px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.presets button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;transition:.18s}
+.presets button:hover{border-color:var(--grn);color:var(--grn2)}
+.presets button.cmp{border-style:dashed;opacity:.8}
+.presets button.on{background:rgba(87,201,139,.15);border-color:var(--grn);color:var(--grn2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:.88rem;color:var(--mut)}
+.f .row{display:flex;align-items:center;gap:10px}
+.f input[type=number],.f select{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;width:100%}
+.f input[type=range]{width:100%;accent-color:var(--grn)}
+.f .val{min-width:92px;text-align:left;font-weight:700;color:var(--grn2);direction:ltr}
+.hint{font-size:.76rem;color:#728896}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px}
+.kpi .k{font-size:.77rem;color:var(--mut)}
+.kpi .v{font-size:1.2rem;font-weight:800;color:var(--grn2);margin-top:2px}
+.kpi .u{font-size:.74rem;color:var(--mut);font-weight:400}
+.kpi.hero-k{border-color:rgba(240,180,41,.55);background:rgba(240,180,41,.08)}
+.kpi.hero-k .v{color:var(--amb)}
+.note{margin-top:14px;border-right:3px solid var(--grn);background:rgba(87,201,139,.07);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.88rem;color:#cfe0e9}
+.note.warn{border-color:var(--red);background:rgba(239,91,91,.09);color:#ffc9c9}
+section.blk{padding:32px 0;border-top:1px solid var(--line)}
+section.blk h2{font-size:1.28rem}
+.muted{color:var(--mut)}
+table.dt{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+table.dt th,table.dt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+table.dt th{color:var(--mut);font-size:.8rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.steps li{counter-increment:s;position:relative;padding-right:44px;font-size:.93rem;color:#cfdde6}
+.steps li::before{content:counter(s);position:absolute;right:0;top:2px;width:28px;height:28px;border-radius:50%;background:rgba(87,201,139,.14);
+  border:1px solid var(--grn);color:var(--grn2);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mut);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;margin-top:18px;font-size:.86rem;color:var(--mut)}
+.finner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){
+  .nav{flex-wrap:wrap}
+  .nav ul{display:flex;order:3;width:100%;margin-inline-start:0;justify-content:flex-start;gap:10px;
+    overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav ul a{font-size:.84rem;white-space:nowrap}
+  .hero .inner{grid-template-columns:1fr;gap:20px}
+  .scene{height:310px;width:100%;max-width:430px;margin-inline:auto}
+  .cap{display:none}
+  .nav ul{display:flex;order:3;width:100%;margin-inline-start:0;justify-content:flex-start;gap:10px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .grid{grid-template-columns:1fr}
+  .res{grid-template-columns:1fr 1fr}
+  .calc{padding:16px}
+}
+@media(max-width:420px){.res{grid-template-columns:1fr}}
+
+.scene .wv{animation:pulse 2.4s ease-out infinite}
+.scene .wv.b{animation-delay:.8s}.scene .wv.c{animation-delay:1.6s}
+@keyframes pulse{0%{opacity:.15;transform:scale(.92)}45%{opacity:.85}100%{opacity:0;transform:scale(1.12)}}
+.scene svg .wv{transform-origin:60px 150px}
+.chart{width:100%;height:auto;display:block;margin-top:10px}
+.chart text{font-size:9px;fill:#8fa3b0}
+
+.scene .sling{stroke-linecap:round}
+.scene .shim{animation:shim 4.6s ease-in-out infinite}
+@keyframes shim{0%,100%{opacity:.25}50%{opacity:.75}}
+.scene .hgr{animation:tpulse 3.4s ease-in-out infinite}
+@keyframes tpulse{0%,100%{opacity:.45}50%{opacity:1}}
+table.dt td b{color:var(--grn2)}
+.panel{overflow-x:auto}
+table.dt td,table.dt th{overflow-wrap:anywhere}
+.flag{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.74rem;font-weight:700}
+.flag.ok{background:rgba(87,201,139,.15);border:1px solid rgba(87,201,139,.5);color:#9ff0c4}
+.flag.warn{background:rgba(240,180,41,.15);border:1px solid rgba(240,180,41,.55);color:#ffd98a}
+.flag.bad{background:rgba(239,91,91,.15);border:1px solid rgba(239,91,91,.55);color:#ffb4b4}
+@media(max-width:560px){
+  .f .row{flex-wrap:wrap}
+  .f .row input[type=number]{order:1;flex:1 1 120px;width:auto}
+  .f .row .val{order:2;text-align:right}
+  .f .row input[type=range]{order:3;width:100%;flex:0 0 100%}
+  .f .row select{order:1;flex:1 1 140px}
+}
+@keyframes heatflow{0%{opacity:.15;transform:translateX(0)}50%{opacity:.95;transform:translateX(7px)}100%{opacity:.15;transform:translateX(14px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Eng Amer Karim</div>
+    <ul>
+      <li><a href="#calc">الحاسبة</a></li>
+      <li><a href="#takeoff">جدول الحصر</a></li>
+      <li><a href="#compare">مقارنة الميل</a></li>
+      <li><a href="#method">طريقة الحساب</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+      <li><a href="docs.html">التوثيق</a></li>
+    </ul>
+    <button class="snd" id="sndBtn" aria-pressed="false" type="button">الصوت: مقفول</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="inner">
+      <div>
+        <div class="kicker">إنشاء · تغطية معدنية</div>
+        <h1>صاج — حاسبة السقف المعدني</h1>
+        <p class="lead">اكتب أبعاد السقف والميل، وتطلع لك المساحة المائلة وطول الصاج وعدد الصفائح بالهدر، وخطوط العوارض وطولها، والبراغي، ووزن الحديد، والتكلفة — وكل رقم في جدول حصر بمعادلته.</p>
+        <div class="chips">
+          <span class="chip">معامل الميل 1/cos θ</span>
+          <span class="chip">هدر حقيقي من الشراء</span>
+          <span class="chip">وزن الصاج 7.85 طن/م³</span>
+          <span class="chip">حدود إدخال مقصوصة</span>
+        </div>
+      </div>
+      <div class="scene" id="scene" aria-label="قطاع في سقف معدني مائل والمطر عليه">
+        <svg id="svg" viewBox="0 0 460 380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="قطاع السقف المعدني">
+          <defs>
+            <linearGradient id="gBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16222c"/><stop offset="1" stop-color="#0c141a"/></linearGradient>
+            <linearGradient id="gSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc4dc"/><stop offset="1" stop-color="#4d6f86"/></linearGradient>
+            <linearGradient id="gWall2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a46"/><stop offset="1" stop-color="#1b2833"/></linearGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="380" fill="url(#gBg)"/>
+          <g id="gRoof"></g><g id="gPur"></g><g id="gDims"></g><g id="gRain"></g><g id="gLabels"></g>
+        </svg>
+        <div class="sbadge" id="sbadge">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel calc" id="calc">
+    <h2>أبعاد السقف</h2>
+    <div class="presets" id="presets">
+      <button type="button" data-p="shed">سقف مستودع ١٨×٩ · ميل ١٥٪</button>
+      <button type="button" data-p="car">مظلة سيارة ٦×٣ · ميل ١٠٪</button>
+      <button type="button" data-p="farm">عنبر دواجن ٣٠×١٢ · ميل ٢٠٪</button>
+      <button type="button" data-p="villa">سقف فيلا ١٢×٦ · ميل ٣٠٪</button>
+    </div>
+    <div class="grid">
+      <div class="f"><label for="len">طول السقف L (م)</label>
+        <div class="row"><input type="number" id="len" min="3" max="60" step="0.5" value="12"><input type="range" id="lenR" min="3" max="60" step="0.5" value="12"><span class="val" id="lenV">١٢٫٠</span></div></div>
+      <div class="f"><label for="span">عرض البحر B من الطنف للقمة (م)</label>
+        <div class="row"><input type="number" id="span" min="1.5" max="20" step="0.25" value="6"><input type="range" id="spanR" min="1.5" max="20" step="0.25" value="6"><span class="val" id="spanV">٦٫٠٠</span></div></div>
+      <div class="f"><label for="slope">ميل السقف (٪)</label>
+        <div class="row"><input type="number" id="slope" min="5" max="60" step="1" value="20"><input type="range" id="slopeR" min="5" max="60" step="1" value="20"><span class="val" id="slopeV">٢٠</span></div>
+        <div class="hint">٢٠٪ = ١١٫٣° · الحد الأدنى المتعارف عليه للصاج المضلع ١٠–١٥٪</div></div>
+      <div class="f"><label for="ew">العرض الفعّال للصفيحة (م)</label>
+        <div class="row"><input type="number" id="ew" min="0.7" max="1.2" step="0.01" value="1.00"><input type="range" id="ewR" min="0.7" max="1.2" step="0.01" value="1.00"><span class="val" id="ewV">١٫٠٠</span></div>
+        <div class="hint">العرض الفعّال = العرض الكلي − تراكب الضلع</div></div>
+      <div class="f"><label for="ov">تراكب طولي على الميل (م)</label>
+        <div class="row"><input type="number" id="ov" min="0" max="0.6" step="0.05" value="0.15"><input type="range" id="ovR" min="0" max="0.6" step="0.05" value="0.15"><span class="val" id="ovV">٠٫١٥</span></div></div>
+      <div class="f"><label for="pur">مسافة العوارض (م)</label>
+        <div class="row"><input type="number" id="pur" min="0.6" max="2" step="0.1" value="1.2"><input type="range" id="purR" min="0.6" max="2" step="0.1" value="1.2"><span class="val" id="purV">١٫٢٠</span></div></div>
+      <div class="f"><label for="t">سُمك الصاج (مم)</label>
+        <div class="row"><input type="number" id="t" min="0.3" max="1.2" step="0.05" value="0.5"><input type="range" id="tR" min="0.3" max="1.2" step="0.05" value="0.5"><span class="val" id="tV">٠٫٥٠</span></div></div>
+      <div class="f"><label for="pm">وزن متر العارضة (كجم/م)</label>
+        <div class="row"><input type="number" id="pm" min="1" max="14" step="0.1" value="3.5"><input type="range" id="pmR" min="1" max="14" step="0.1" value="3.5"><span class="val" id="pmV">٣٫٥</span></div></div>
+      <div class="f"><label for="spr">براغي لكل م²</label>
+        <div class="row"><input type="number" id="spr" min="4" max="16" step="1" value="8"><input type="range" id="sprR" min="4" max="16" step="1" value="8"><span class="val" id="sprV">٨</span></div></div>
+      <div class="f"><label for="ps">سعر م² الصاج (جنيه)</label>
+        <div class="row"><input type="number" id="ps" min="100" max="1200" step="10" value="320"><input type="range" id="psR" min="100" max="1200" step="10" value="320"><span class="val" id="psV">٣٢٠</span></div></div>
+      <div class="f"><label for="pp">سعر متر العارضة (جنيه)</label>
+        <div class="row"><input type="number" id="pp" min="20" max="400" step="5" value="95"><input type="range" id="ppR" min="20" max="400" step="5" value="95"><span class="val" id="ppV">٩٥</span></div></div>
+      <div class="f"><label for="pc">سعر البرغي (جنيه)</label>
+        <div class="row"><input type="number" id="pc" min="0.5" max="15" step="0.5" value="2.5"><input type="range" id="pcR" min="0.5" max="15" step="0.5" value="2.5"><span class="val" id="pcV">٢٫٥٠</span></div></div>
+    </div>
+    <div class="res" id="res">
+      <div class="kpi hero-k"><div class="k">المساحة المائلة (التغطية)</div><div class="v" id="oAs">—<span class="u"> م²</span></div></div>
+      <div class="kpi"><div class="k">المساحة الأفقية</div><div class="v" id="oAf">—<span class="u"> م²</span></div></div>
+      <div class="kpi"><div class="k">زاوية الميل</div><div class="v" id="oAng">—<span class="u"> °</span></div></div>
+      <div class="kpi"><div class="k">طول الصاج على الميل</div><div class="v" id="oLen">—<span class="u"> م</span></div></div>
+      <div class="kpi"><div class="k">عدد الصفائح</div><div class="v" id="oSh">—<span class="u"> لوح</span></div></div>
+      <div class="kpi"><div class="k">مساحة الشراء</div><div class="v" id="oBuy">—<span class="u"> م²</span></div></div>
+      <div class="kpi"><div class="k">الهدر</div><div class="v" id="oWaste">—<span class="u"> ٪</span></div></div>
+      <div class="kpi"><div class="k">خطوط العوارض</div><div class="v" id="oLines">—<span class="u"> خط</span></div></div>
+      <div class="kpi"><div class="k">طول العوارض</div><div class="v" id="oPur">—<span class="u"> م</span></div></div>
+      <div class="kpi"><div class="k">عدد البراغي</div><div class="v" id="oScr">—<span class="u"> برغي</span></div></div>
+      <div class="kpi"><div class="k">وزن الصاج</div><div class="v" id="oKg">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">وزن السقف كله</div><div class="v" id="oKgT">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">التكلفة الإجمالية</div><div class="v" id="oCost">—<span class="u"> جنيه</span></div></div>
+      <div class="kpi"><div class="k">سعر المتر المغطى</div><div class="v" id="oPer">—<span class="u"> جنيه/م²</span></div></div>
+      <div class="kpi"><div class="k">الحمل على السقف</div><div class="v" id="oLoad">—<span class="u"> كجم/م²</span></div></div>
+      <div class="kpi"><div class="k">الارتفاع الرأسي (الرِيز)</div><div class="v" id="oRise">—<span class="u"> م</span></div></div>
+    </div>
+    <div class="note" id="note">—</div>
+  </section>
+  <section class="blk" id="takeoff">
+    <h2>جدول الحصر — كل بند بمعادلته</h2>
+    <p class="muted">الأرقام دي بتتغير مع أي تعديل فوق. العمود الأخير بيوريك المعادلة بالحروف.</p>
+    <div class="panel" style="padding:6px 14px 14px"><table class="dt" id="takeTbl">
+      <thead><tr><th>البند</th><th>القيمة</th><th>المعادلة</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="blk" id="compare">
+    <h2>مقارنة الميل</h2>
+    <p class="muted">نفس الأبعاد بميول مختلفة — شوف الميل بيعمل إيه في طول الصاج والهدر والتكلفة.</p>
+    <div class="panel" style="padding:6px 14px 14px"><table class="dt" id="cmpTbl">
+      <thead><tr><th>الميل</th><th>الزاوية</th><th>مساحة مائلة</th><th>طول الصاج</th><th>هدر</th><th>تكلفة</th><th>الحالة</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="blk" id="method">
+    <h2>إزاي بنحسب</h2>
+    <ol class="steps">
+      <li><b>الميل:</b> الميل ٪ معناه ارتفاع لكل ١٠٠ طول أفقي، فطا θ = الميل ÷ ١٠٠.</li>
+      <li><b>معامل الميل:</b> ١ ÷ cos θ — بيحوّل أي طول أفقي لطوله الحقيقي على الميل (الوتر).</li>
+      <li><b>المساحة المائلة:</b> المساحة الأفقية × معامل الميل. دي المساحة اللي بتتغطى فعلاً، ومش اللي بتتحاسب عليها.</li>
+      <li><b>طول الصاج:</b> عرض البحر × معامل الميل + التراكب الطولي.</li>
+      <li><b>عدد الصفائح:</b> طول السقف ÷ العرض الفعّال، وبنقرّب لفوق — مش بنشتري ربع لوح.</li>
+      <li><b>الهدر:</b> (مساحة الشراء − المساحة المائلة) ÷ المساحة المائلة. بيطلع من التقريب والعرض الفعّال، مش من سوء شغل.</li>
+      <li><b>العوارض:</b> عدد الخطوط = (طول الوتر ÷ مسافة العوارض) + ١ — الخط الأول والأخير موجودين دايماً.</li>
+      <li><b>البراغي:</b> المساحة المائلة × عدد البراغي للمتر المربع.</li>
+      <li><b>الوزن:</b> الصاج = السُمك بالمتر × ٧٨٥٠ كجم/م³ × ١٫٠٥ (معامل التضليع)، والعوارض = الطول × وزن المتر.</li>
+      <li><b>التكلفة:</b> كل بند × سعره، والمتر المغطى = الإجمالي ÷ المساحة المائلة.</li>
+    </ol>
+  </section>
+
+  <section class="blk" id="faq">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>ليه بحسب على المساحة المائلة مش الأفقية؟</summary><p>لأن الصاج بيتمدد على الميل. سقف ١٠٠ م² أفقي بميل ٢٠٪ بياخد ١٠٢ م² صاج. الفرق صغير في الميل الخفيف، وبيكبر بسرعة بعد ٣٠٪.</p></details>
+    <details><summary>العرض الفعّال إيه الفرق بينه وبين العرض الكلي؟</summary><p>الصاج المضلع بيتشابك ضلع في ضلع، فالجزء اللي بيغطي فعلاً أقل من عرض اللوح. مثلاً لوح ١٠١٥ مم عرضه الفعّال ١٠٠٠ مم — الفرق ده مش بيتحسب في التغطية.</p></details>
+    <details><summary>أقل ميل مسموح قد إيه؟</summary><p>للصاج المضلع المتعارف عليه ١٠–١٥٪ كحد أدنى، وأقل من كده المياه بتتراكم على التراكب وترشّح. الحاسبة بتحذّرك تحت ١٠٪، والكود المحلي أو مُصنّع الصاج هو المرجع النهائي.</p></details>
+    <details><summary>ليه التراكب الطولي ١٥ سم؟</summary><p>ده المتعارف عليه لصفّين متتاليين. الصاج اللي بيتجاب بطول الوتر كامل (صف واحد) بيشيل التراكب خالص، بس بيتصعّب شيله لو طوله زاد عن ١٢ م.</p></details>
+    <details><summary>الوزن اللي طالع ده كل الحمل؟</summary><p>لأ. ده وزن الصاج والعوارض بس. لازم تضيف عليه وزن العزل والتبطين وأي تجهيزات معلّقة، وبعدها تتأكد من العوارض والجمالون عند مهندس إنشائي.</p></details>
+    <details><summary>فيه حاجة مش محسوبة؟</summary><p>أيوه: الشبكة السفلية والجمالون، الأعمدة، القوائم، الزوايا والراكات، البراغي في الأطراف، العزل، والحمل الحيوي والرياح. الحاسبة دي حصر تغطية وتكلفة، مش تصميم إنشائي.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap finner">
+    <div>Eng Amer Karim — حاسبة السقف المعدني والصاج المضلع · <a href="docs.html">التوثيق</a></div>
+    <div>
+      <a href="https://eng-amer-karim.vercel.app/">الموقع</a> ·
+      <a href="https://cv-amer.vercel.app/">السيرة الذاتية</a> ·
+      <a href="https://github.com/amerkarimhm">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩", LAT="0123456789";
+function ar(v,d){ if(v===null||v===undefined||!isFinite(v)) return "—";
+  var s=Number(v).toFixed(d===undefined?1:d); var neg=s.charAt(0)==="-"; if(neg) s=s.slice(1);
+  var out=""; for(var i=0;i<s.length;i++){var c=s.charAt(i); var k=LAT.indexOf(c); out += (k>=0? AR.charAt(k) : (c==="."? "٫":c));}
+  return (neg?"−":"")+out; }
+function $(id){return document.getElementById(id);}
+function el(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t); for(var k in a) e.setAttribute(k,a[k]); return e;}
+function clamp(v,lo,hi){ if(!isFinite(v)) return lo; return Math.min(hi,Math.max(lo,v)); }
+
+var LIM={len:[3,60],span:[1.5,20],slope:[5,60],ew:[0.7,1.2],ov:[0,0.6],pur:[0.6,2],
+         t:[0.3,1.2],pm:[1,14],spr:[4,16],ps:[100,1200],pp:[20,400],pc:[0.5,15]};
+var DEC={len:1,span:2,slope:0,ew:2,ov:2,pur:2,t:2,pm:1,spr:0,ps:0,pp:0,pc:2};
+
+function read(id){
+  var v=parseFloat($(id).value); if(!isFinite(v)) v=LIM[id][0];
+  v=clamp(v,LIM[id][0],LIM[id][1]);
+  if(id==="spr"||id==="ps"||id==="pp"||id==="slope") v=Math.round(v);
+  return v;
+}
+function show(id){
+  var v=read(id);
+  $(id).value = (id==="spr"||id==="ps"||id==="pp"||id==="slope")? String(v) : v.toFixed(DEC[id]);
+  if($(id+"R")) $(id+"R").value=v;
+  if($(id+"V")) $(id+"V").textContent = ar(v,DEC[id]);
+  return v;
+}
+
+function calc(){
+  var L=read("len"), B=read("span"), S=read("slope"), EW=read("ew"), OV=read("ov"), P=read("pur"),
+      T=read("t"), PM=read("pm"), SPR=read("spr"), PS=read("ps"), PP=read("pp"), PC=read("pc");
+  var th=Math.atan(S/100), fac=1/Math.cos(th), ang=th*180/Math.PI;
+  var Af=L*B;
+  var As=Af*fac;
+  var rafter=B*fac;
+  var rise=B*S/100;
+  var sheetLen=rafter+OV;
+  var sheets=Math.ceil(L/EW-1e-9);
+  var buy=sheets*sheetLen*EW;
+  var waste=(buy-As)/As*100;
+  var lines=Math.ceil(rafter/P-1e-9)+1;
+  var purLen=lines*L;
+  var screws=Math.ceil(As*SPR);
+  var kgm2=T*7.85*1.05;
+  var sheetKg=buy*kgm2;
+  var purKg=purLen*PM;
+  var totKg=sheetKg+purKg;
+  var load=totKg/As;
+  var cS=buy*PS, cP=purLen*PP, cB=screws*PC;
+  var tot=cS+cP+cB;
+  var per=tot/As;
+  return {L:L,B:B,S:S,EW:EW,OV:OV,P:P,T:T,PM:PM,SPR:SPR,PS:PS,PP:PP,PC:PC,
+    fac:fac,ang:ang,Af:Af,As:As,rafter:rafter,rise:rise,sheetLen:sheetLen,sheets:sheets,
+    buy:buy,waste:waste,lines:lines,purLen:purLen,screws:screws,kgm2:kgm2,sheetKg:sheetKg,
+    purKg:purKg,totKg:totKg,load:load,cS:cS,cP:cP,cB:cB,tot:tot,per:per};
+}
+
+function note(r){
+  var n=$("note"), cls="note", msg=[];
+  if(r.S<10) msg.push("ميل "+ar(r.S,0)+"٪ أقل من ١٠٪ — المياه هتتراكم على التراكب وترشّح. الحد الأدنى المتعارف عليه للصاج المضلع ١٠–١٥٪.");
+  if(r.S>45) msg.push("ميل "+ar(r.S,0)+"٪ عالي جداً — الصاج محتاج تثبيت إضافي عند الأطراف والزوابع، والحركة على السقف خطر.");
+  if(r.T<0.4) msg.push("سُمك "+ar(r.T,2)+" مم رقيق — صاج أقل من ٠٫٤ مم بيتشوّه تحت المشي والرياح.");
+  if(r.sheetLen>12) msg.push("طول الصاج "+ar(r.sheetLen,2)+" م أطول من ١٢ م — النقل والتداول بيصعبوا. فكّر في صفّين بتراكب، أو قصّ من المصنع.");
+  if(r.waste>15) msg.push("الهدر "+ar(r.waste,1)+"٪ عالي — سببه عرض السقف مش من مضاعفات العرض الفعّال. جرّب عرض صفيحة مختلف.");
+  if(msg.length){ cls="note warn"; }
+  else { msg=["السقف "+ar(r.As,1)+" م² تغطية بميل "+ar(r.S,0)+"٪ (زاوية "+ar(r.ang,1)+"°). الهدر "+ar(r.waste,1)+"٪ من الشراء، والتكلفة "+ar(r.tot,0)+" جنيه بسعر "+ar(r.per,0)+" جنيه للمتر المغطى."]; }
+  n.className=cls; n.textContent=msg.join(" ");
+}
+
+var ROWS=[
+ ["المساحة الأفقية","Af","م²",1,"L × B"],
+ ["معامل الميل","fac","—",4,"1 ÷ cos(atan(S÷100))"],
+ ["المساحة المائلة","As","م²",2,"المساحة الأفقية × معامل الميل"],
+ ["الرِيز (الارتفاع الرأسي)","rise","م",3,"B × S ÷ 100"],
+ ["طول الوتر على الميل","rafter","م",3,"B × معامل الميل"],
+ ["طول الصاج المطلوب","sheetLen","م",3,"طول الوتر + التراكب"],
+ ["عدد الصفائح","sheets","لوح",0,"⌈L ÷ العرض الفعّال⌉"],
+ ["مساحة الشراء","buy","م²",2,"عدد الصفائح × طول الصاج × العرض الفعّال"],
+ ["الهدر","waste","٪",2,"(الشراء − المائل) ÷ المائل × 100"],
+ ["خطوط العوارض","lines","خط",0,"⌈طول الوتر ÷ المسافة⌉ + 1"],
+ ["طول العوارض","purLen","م",1,"عدد الخطوط × L"],
+ ["عدد البراغي","screws","برغي",0,"المساحة المائلة × براغي/م²"],
+ ["وزن م² الصاج","kgm2","كجم/م²",3,"السُمك(م) × 7850 × 1.05"],
+ ["وزن الصاج","sheetKg","كجم",1,"مساحة الشراء × وزن م²"],
+ ["وزن العوارض","purKg","كجم",1,"طول العوارض × وزن المتر"],
+ ["وزن السقف كله","totKg","كجم",1,"وزن الصاج + وزن العوارض"],
+ ["الحمل لكل م² مغطى","load","كجم/م²",2,"الوزن الكلي ÷ المساحة المائلة"],
+ ["تكلفة الصاج","cS","جنيه",0,"مساحة الشراء × سعر م²"],
+ ["تكلفة العوارض","cP","جنيه",0,"طول العوارض × سعر المتر"],
+ ["تكلفة البراغي","cB","جنيه",0,"عدد البراغي × سعر البرغي"],
+ ["التكلفة الإجمالية","tot","جنيه",0,"مجموع البنود الثلاثة"],
+ ["سعر المتر المغطى","per","جنيه/م²",1,"الإجمالي ÷ المساحة المائلة"]
+];
+function table(r){
+  var tb=$("takeTbl").getElementsByTagName("tbody")[0], h="";
+  for(var i=0;i<ROWS.length;i++){
+    var k=ROWS[i][1];
+    h+='<tr><td>'+ROWS[i][0]+'</td><td><b>'+ar(r[k],ROWS[i][3])+'</b> '+ROWS[i][2]+'</td><td class="muted" style="font-size:.82rem">'+ROWS[i][4]+'</td></tr>';
+  }
+  tb.innerHTML=h;
+}
+function compare(r){
+  var tb=$("cmpTbl").getElementsByTagName("tbody")[0], h="";
+  var list=[10,15,20,30,40,50];
+  for(var i=0;i<list.length;i++){
+    var S=list[i], th=Math.atan(S/100), fac=1/Math.cos(th);
+    var As=r.Af*fac, sl=r.B*fac+r.OV, sh=Math.ceil(r.L/r.EW-1e-9);
+    var buy=sh*sl*r.EW, w=(buy-As)/As*100;
+    var ln=Math.ceil((r.B*fac)/r.P-1e-9)+1;
+    var cost=buy*r.PS + ln*r.L*r.PP + Math.ceil(As*r.SPR)*r.PC;
+    var st, cl;
+    if(S<10){st="أقل من الحد";cl="bad";}
+    else if(S<=25){st="مناسب";cl="ok";}
+    else if(S<=40){st="عالي";cl="warn";}
+    else {st="عالي جداً";cl="warn";}
+    h+='<tr><td><b>'+ar(S,0)+'٪</b></td><td>'+ar(th*180/Math.PI,1)+'°</td><td>'+ar(As,1)+' م²</td><td>'+ar(sl,2)+' م</td><td>'+ar(w,1)+'٪</td><td>'+ar(cost,0)+' جنيه</td><td><span class="flag '+cl+'">'+st+'</span></td></tr>';
+  }
+  tb.innerHTML=h;
+}
+var state=null;
+function scene(r){
+  var g1=$("gRoof"), g2=$("gPur"), g3=$("gDims"), g4=$("gRain"), g5=$("gLabels");
+  [g1,g2,g3,g5].forEach(function(g){ while(g.firstChild) g.removeChild(g.firstChild); });
+  var x0=58, x1=398, yb=300;
+  var pxm=(x1-x0)/r.B;
+  var risePx=r.rise*pxm;
+  var yr=Math.max(70,yb-risePx);
+  var ang=Math.atan2(yb-yr, x1-x0);
+  // الحوائط
+  var wallL=el("rect",{x:x0-26,y:yb,width:26,height:yb-336>0?0:34,fill:"url(#gWall2)",stroke:"#3a4d5b"});
+  g1.appendChild(wallL);
+  var post=el("rect",{x:x0-30,y:yb,width:34,height:36,fill:"url(#gWall2)",stroke:"#3a4d5b"});
+  g1.appendChild(post);
+  var post2=el("rect",{x:x1-4,y:yr,width:30,height:yb-yr+36,fill:"url(#gWall2)",stroke:"#3a4d5b"});
+  g1.appendChild(post2);
+  // الصاج
+  var roof=el("line",{x1:x0,y1:yb,x2:x1,y2:yr,stroke:"url(#gSteel)","stroke-width":9,"stroke-linecap":"round"});
+  g1.appendChild(roof);
+  // تضليع
+  var n=Math.max(10,Math.round((x1-x0)/11));
+  for(var i=0;i<=n;i++){
+    var t=i/n, px=x0+(x1-x0)*t, py=yb+(yr-yb)*t;
+    var dx=Math.sin(ang)*5, dy=-Math.cos(ang)*5;
+    var tick=el("line",{x1:px-dx,y1:py-dy,x2:px+dx,y2:py+dy,stroke:"#cfe3ef","stroke-width":1.1,opacity:".55"});
+    g1.appendChild(tick);
+  }
+  // العوارض تحت الصاج
+  var nl=Math.min(r.lines,18);
+  for(var j=0;j<nl;j++){
+    var tj=nl===1?0:j/(nl-1);
+    var qx=x0+(x1-x0)*tj, qy=yb+(yr-yb)*tj;
+    var ox=Math.sin(ang)*9, oy=Math.cos(ang)*9;
+    var c=el("circle",{cx:qx+ox,cy:qy+oy,r:3.4,fill:"#6f8fa3",stroke:"#9fc4dc","stroke-width":".8"});
+    g2.appendChild(c);
+  }
+  // الأبعاد
+  var dl=el("line",{x1:x0,y1:yb+30,x2:x1,y2:yb+30,stroke:"#57c98b","stroke-width":1.2,"stroke-dasharray":"4 3"});
+  g3.appendChild(dl);
+  [x0,x1].forEach(function(px){ g3.appendChild(el("line",{x1:px,y1:yb+24,x2:px,y2:yb+36,stroke:"#57c98b","stroke-width":1.2})); });
+  var rl=el("line",{x1:x1+18,y1:yr,x2:x1+18,y2:yb,stroke:"#f0b429","stroke-width":1.2,"stroke-dasharray":"4 3"});
+  g3.appendChild(rl);
+  [yr,yb].forEach(function(py){ g3.appendChild(el("line",{x1:x1+12,y1:py,x2:x1+24,y2:py,stroke:"#f0b429","stroke-width":1.2})); });
+  var arc=el("path",{d:"M "+(x0+52)+" "+yb+" A 52 52 0 0 1 "+(x0+52*Math.cos(ang))+" "+(yb-52*Math.sin(ang)),fill:"none",stroke:"#6aa9ff","stroke-width":1.2});
+  g3.appendChild(arc);
+  function txt(x,y,s,fill,size,anchor){ var e=el("text",{x:x,y:y,fill:fill,"font-size":size||11,"text-anchor":anchor||"middle"}); e.textContent=s; g5.appendChild(e); return e; }
+  txt((x0+x1)/2, yb+48, "B = "+ar(r.B,2)+" م", "#8fa3b0", 11);
+  txt(x1+30, (yr+yb)/2, "ارتفاع "+ar(r.rise,2)+" م", "#f0b429", 10, "start");
+  txt(x0+58, yb-8, ar(r.ang,1)+"°", "#6aa9ff", 11, "start");
+  txt(230, 30, ar(r.As,1)+" م² تغطية · "+ar(r.sheets,0)+" لوح", "#8ff0b8", 12);
+  txt(230, 372, "ميل "+ar(r.S,0)+"٪ · "+ar(r.lines,0)+" خط عوارض", "#8fa3b0", 11);
+  var b=$("sbadge");
+  b.className="sbadge"+(r.S<10?" warn":"");
+  b.textContent=ar(r.ang,1)+"° · "+ar(r.sheets,0)+" لوح";
+  buildDrops(r,x0,x1,yb,yr);
+}
+
+var drops=[];
+function buildDrops(r,x0,x1,yb,yr){
+  var g=$("gRain"); while(g.firstChild) g.removeChild(g.firstChild);
+  drops=[];
+  var N=24;
+  for(var i=0;i<N;i++){
+    var x=x0+Math.random()*(x1-x0+40)-10;
+    var y=Math.random()*(yb-40)+10;
+    var ln=el("line",{x1:x,y1:y,x2:x-2,y2:y+11,stroke:"#9fc4dc","stroke-width":1.1,opacity:".55"});
+    g.appendChild(ln);
+    drops.push({e:ln,x:x,y:y,v:1.6+Math.random()*1.8});
+  }
+  drops.x0=x0; drops.x1=x1; drops.yb=yb; drops.yr=yr;
+}
+function roofY(x){
+  var t=(x-drops.x0)/(drops.x1-drops.x0);
+  if(t<0) t=0; if(t>1) t=1;
+  return drops.yb+(drops.yr-drops.yb)*t;
+}
+var running=true;
+function tick(){
+  if(running && drops.length){
+    for(var i=0;i<drops.length;i++){
+      var d=drops[i]; d.y+=d.v;
+      var ry=roofY(d.x);
+      if(d.y>=ry){ d.y=ry- (Math.random()*40+8); d.x=drops.x0+Math.random()*(drops.x1-drops.x0); }
+      d.e.setAttribute("x1",d.x); d.e.setAttribute("y1",d.y);
+      d.e.setAttribute("x2",d.x-2); d.e.setAttribute("y2",d.y+11);
+    }
+  }
+  requestAnimationFrame(tick);
+}
+
+var AC=null, noiseGain=null, blipTimer=null;
+function audioOn(){
+  if(!AC){
+    var Ctx=window.AudioContext||window.webkitAudioContext; if(!Ctx) return false;
+    AC=new Ctx();
+    var len=2*AC.sampleRate, buf=AC.createBuffer(1,len,AC.sampleRate), d=buf.getChannelData(0);
+    for(var i=0;i<len;i++) d[i]=(Math.random()*2-1)*0.5;
+    var src=AC.createBufferSource(); src.buffer=buf; src.loop=true;
+    var bp=AC.createBiquadFilter(); bp.type="bandpass"; bp.frequency.value=1900; bp.Q.value=0.6;
+    noiseGain=AC.createGain(); noiseGain.gain.value=0.0;
+    src.connect(bp); bp.connect(noiseGain); noiseGain.connect(AC.destination); src.start();
+  }
+  if(AC.state==="suspended") AC.resume();
+  noiseGain.gain.setTargetAtTime(0.05,AC.currentTime,0.4);
+  blipTimer=setInterval(function(){
+    if(!AC||AC.state!=="running") return;
+    var o=AC.createOscillator(), g=AC.createGain();
+    o.type="sine"; o.frequency.value=1800+Math.random()*1600;
+    g.gain.value=0.0;
+    o.connect(g); g.connect(AC.destination);
+    var t=AC.currentTime;
+    g.gain.setValueAtTime(0.0,t); g.gain.linearRampToValueAtTime(0.035,t+0.005);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+0.18);
+    o.start(t); o.stop(t+0.2);
+  },260);
+  return true;
+}
+function audioOff(){
+  if(noiseGain&&AC) noiseGain.gain.setTargetAtTime(0,AC.currentTime,0.2);
+  if(blipTimer){ clearInterval(blipTimer); blipTimer=null; }
+}
+var sndOn=false;
+$("sndBtn").addEventListener("click",function(){
+  sndOn=!sndOn;
+  if(sndOn){ sndOn=audioOn(); } else { audioOff(); }
+  this.setAttribute("aria-pressed",sndOn?"true":"false");
+  this.textContent = sndOn? "الصوت: شغّال" : "الصوت: مقفول";
+});
+function set(id,v,d){ $(id).textContent = ar(v,d); }
+function render(){
+  var r=calc(); state=r;
+  set("oAs",r.As,2); set("oAf",r.Af,2); set("oAng",r.ang,1); set("oLen",r.sheetLen,3);
+  set("oSh",r.sheets,0); set("oBuy",r.buy,2); set("oWaste",r.waste,1); set("oLines",r.lines,0);
+  set("oPur",r.purLen,1); set("oScr",r.screws,0); set("oKg",r.sheetKg,1); set("oKgT",r.totKg,1);
+  set("oCost",r.tot,0); set("oPer",r.per,1); set("oLoad",r.load,2); set("oRise",r.rise,3);
+  note(r); table(r); compare(r); scene(r);
+  window.__saj.values={
+    L:r.L,B:r.B,S:r.S,EW:r.EW,OV:r.OV,P:r.P,T:r.T,PM:r.PM,SPR:r.SPR,
+    fac:r.fac,ang:r.ang,Af:r.Af,As:r.As,rafter:r.rafter,rise:r.rise,sheetLen:r.sheetLen,
+    sheets:r.sheets,buy:r.buy,waste:r.waste,lines:r.lines,purLen:r.purLen,screws:r.screws,
+    kgm2:r.kgm2,sheetKg:r.sheetKg,purKg:r.purKg,totKg:r.totKg,load:r.load,
+    cS:r.cS,cP:r.cP,cB:r.cB,tot:r.tot,per:r.per
+  };
+}
+
+var IDS=["len","span","slope","ew","ov","pur","t","pm","spr","ps","pp","pc"];
+IDS.forEach(function(id){
+  var n=$(id), rg=$(id+"R");
+  n.addEventListener("input",function(){ show(id); render(); });
+  n.addEventListener("change",function(){ show(id); render(); });
+  if(rg) rg.addEventListener("input",function(){ n.value=rg.value; show(id); render(); });
+});
+
+var PRE={
+  shed:{len:18,span:9,slope:15,ew:1.00,ov:0.15,pur:1.2,t:0.5},
+  car:{len:6,span:3,slope:10,ew:1.00,ov:0.10,pur:1.0,t:0.45},
+  farm:{len:30,span:12,slope:20,ew:1.00,ov:0.20,pur:1.2,t:0.5},
+  villa:{len:12,span:6,slope:30,ew:1.05,ov:0.15,pur:1.2,t:0.6}
+};
+var pbtns=$("presets").getElementsByTagName("button");
+for(var i=0;i<pbtns.length;i++){
+  pbtns[i].addEventListener("click",function(){
+    var p=PRE[this.getAttribute("data-p")]; if(!p) return;
+    for(var k in p){ $(k).value=p[k]; show(k); }
+    for(var j=0;j<pbtns.length;j++) pbtns[j].className="";
+    this.className="on";
+    render();
+  });
+}
+
+window.__saj={values:null,calc:calc,render:render,version:"227"};
+IDS.forEach(function(id){ show(id); });
+render();
+requestAnimationFrame(tick);
+document.addEventListener("visibilitychange",function(){ running=!document.hidden; });
+})();
+</script>
+</body>
+</html>
